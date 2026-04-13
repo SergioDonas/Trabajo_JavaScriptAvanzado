@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="icon" href="../images/favicon.jpg" sizes="32x32">
+    <title>Presupuestos</title>
+</head>
+<body>
+    <header>
+        <nav id="cabecera">
+            <a href="../index.html">
+                <img  class="logo" src="../images/logorolex.jpg" alt="logo rolex" width="310" height="162">
+            </a>
+            <ul>
+                <li>
+                    <a href="../index.html">INICIO</a>
+                </li>
+                <li>
+                    <a href="./galería.html">GALERÍA</a>
+                </li>
+                <li>
+                    <a href="./presupuestos.html">PRESUPUESTO</a>
+                </li>
+                <li>
+                    <a href="./contacto.html">CONTACTO</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="form-datos">
+            <form id="formulario-datos">
+                <h3>Formulario de solicitud</h3>
+                <p>Nombre: <input type="text" name="nombre" id="nombre" value=""> *</p>
+                <p>Apellidos: <input type="text" name="Apellidos" id="apellidos" value=""> *</p>
+                <p>Teléfono: <input type="text" name="telefono" id="tlf" value=""> *</p>
+                <p>E-mail: <input type="text" name="correo" id="correo" value=""> *</p>
+            </form>
+        </div>
+        <div class="form-presupuesto">
+            <form id="formulario-select">
+                <h3 class="presupuesto">Presupuesto</h3>
+                <div class="hombre">
+                     Elige un producto para hombre
+                    <select class="producto" id="options" onchange="mostrarResumen()">
+                        <option value="">Elige producto</option>
+                        <option value="Air-king" data-precio="8000€">Air-king Acero - 8.000€</option>
+                        <option value="Deepsea" data-precio="63000">Deepsea  Oro - 63.000€</option>
+                        <option value="Explorer" data-precio="7000">Explorer Acero - 7.800€</option>
+                        <option value="GMT-Master" data-precio="13300">GMT-Master Acero - 13.300€</option>
+                        <option value="Landweller" data-precio="14300">Landweller Acero - 14.300€</option>
+                        <option value="Submariner" data-precio="9850">Submariner Acero - 9.850€</option>
+                    </select> *              
+                </div>
+                <div class="mujer">
+                    Elige un producto para mujer
+                    <select class="producto" id="options-lady" onchange="mostrarResumen()">
+                        <option value="">Elige producto</option>
+                        <option value="Datejust" data-precio="23550€">Datejust</option>
+                        <option value="Datejust Green" data-precio="37950€">Datejust Green</option>
+                        <option value="Datejust 28 Everose" data-precio="50700€">Datejust 28 Everose</option>
+                        <option value="Datejust Oystersteel" data-precio="13800€">Datejust Oystersteel</option>
+                        <option value="Datejust Gold 28" data-precio="47500€">Datejust Gold 28</option>
+                        <option value="Lady Datejust Pink" data-precio="56150€">Lady Datejust Pink</option>
+                     </select> *
+                </div>
+                <div class="entrega">
+                    Seleccione plazo de entrega
+                    <select class="producto" id="plazo-entrega" onchange="mostrarResumen()">
+                        <option value="">Plazo de entrega</option>
+                        <option value="Envío estándar" data-precio="0">Envío estándar de 10 a 15 días</option>
+                        <option value="Envío rápido" data-precio="5">Envío rápido de 3 a 10 días</option>
+                        <option value="Envío premium" data-precio="8">Envío premium de 2 a 3 días</option>
+                    </select> *
+                    <p class="envio">Envío estándar de 10 a 15 días hábiles sin coste<br><br>
+                    Envío rápido de 3 a 10 días hábiles, 5€<br><br>
+                    Envío premium de 2 a 3 días hábiles, 8€</p>
+                </div>
+                <div class="acabados">
+                    Seleccione acabado del reloj
+                    <select class="producto" id="acabado" onchange="mostrarResumen()">
+                        <option value="">Acabado del reloj</option>
+                        <option value="Acero" data-precio="0">Acero</option>
+                        <option value="Acero / Oro" data-precio="15000">Acero / Oro</option>
+                        <option value="Oro" data-precio="40000">Oro</option>
+                    </select>*
+                    <p class="correa">Acabado en Acero sin coste<br><br>
+                    Acabado en Acero/Oro +15.000€<br><br>
+                    Acabado en Oro +40.000€</p>
+                </div>
+                <div class="privacidad">
+                    <h3>Aceptación y envío del presupuesto</h3>
+                <div class="permisos">
+                    <div class="condiciones">
+                        Acepto los términos y condiciones de privadidad
+                        <input type="checkbox" name="aceptacion" id="aceptacion"> *
+                        </div>
+                    <p class="parrafo-resumen">Resumen del pedido <input type="text" name="resumen" id="resumen" value=""></p>
+                    <p class="campos">(*) Rellene los campos obligatorios para enviar correctamente el formulario</p>
+                    </div>
+                </div>
+                <div class="total">
+                    <p class="p-total">Total a pagar</p><input type="text" name="total" id="total-pago" value="">
+                </div>
+                <div class="button">
+                    <input type="button" name="enviar" value="Enviar Formulario" onclick="validarForm()">
+                    <input type="button" name="reset" value="Borrar Formulario" onclick="borrarForm()">
+                </div>  
+            </form>
+        </div>
+    </main> 
+    <footer id="pie" class="foot">
+        <div id="aviso">
+            <p class="legal">Aviso Legal</p>   
+            <a class="terminos" href="https://www.rolex.com/es/legal-notices/terms-of-use">Términos de uso</a>
+            <a class="aviso" href="https://www.rolex.com/es/legal-notices/privacy-notice">Aviso de privacidad</a>
+            <a class="cookies" href="https://www.rolex.com/es/legal-notices/cookies">Cookies</a>
+        </div>
+        <div id="enlaces">
+            <a href="https://www.instagram.com/rolex/">
+                <img id="img_insta" src="../images/insta.jpg"  alt="logo instagram" width="200" height="100">
+            </a>
+            <a href="https://www.facebook.com/rolex/?locale=es_ES">
+                <img id="img_face" src="../images/facebook.jpg"  alt="logo facebook" width="200" height="100">
+            </a>
+            <a href="https://x.com/ROLEX">
+                <img id="img_x" src="../images/x.jpg"  alt="logo x" width="200" height="100">
+            </a>
+            <a href="https://www.threads.com/@rolex?hl=es">
+                <img id="img_threads" src="../images/threads.jpg"  alt="logo threads" width="200" height="100">
+            </a>
+        </div>
+        <div id="direccion">
+            <img id="maps" src="../images/maps.jpg" alt="logo maps" width="580" height="386">
+            <p class="rue">Rue François Dussand 3,5,7 Ginebra</p>
+        </div>
+    </footer>
+    <script src="../js/javascript.js"></script> 
+</body>
+</html>

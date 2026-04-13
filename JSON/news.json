@@ -1,0 +1,31 @@
+{
+   "noticias": [
+        {
+            "deportes": "Rolex con el tenis",
+            "contenido": [
+                {
+                    "titulo": "El triunfo en la pista",
+                    "parrafo": "Duelos espectaculares. Escenarios emblemáticos. Una temporada impresionante. Cada torneo, cada partido, cada juego requiere superar sus límites para encontrar el camino a la victoria. El tenis es un juego de técnica y fuerza, pero también de perseverancia y precisión. Es un deporte en constante evolución, con nuevos desafíos, nuevas historias y nuevos campeones. Es una disciplina que Rolex ha apoyado durante casi 50 años, acompañando sus competiciones más prestigiosas."
+                }
+            ]          
+        },
+        {
+            "deportes": "Rolex con el golf",
+            "contenido": [
+                {
+                    "titulo": "Un compromiso inquebrantable",
+                    "parrafo": "Las calles y los «greens» son el escenario de competiciones épicas que requieren precisión, maestría y perseverancia: cualidades presentes en el corazón de la identidad de Rolex. Durante casi 60 años, hemos brindado apoyo al juego del golf, sus eventos más prestigiosos, jugadores legendarios y jóvenes talentos prometedores."
+                }
+            ]          
+        },
+         {
+            "deportes": "Rolex con el automovilismo",
+            "contenido": [
+                {
+                    "titulo": "Hasta el último segundo",
+                    "parrafo": "Dominar el poder de la mecánica para desafiar las leyes del tiempo. Controlar el riesgo para determinar la trayectoria ideal. Hasta la victoria.La búsqueda del progreso técnico está en el corazón de los vínculos de Rolex con el automovilismo. Estos lazos se remontan a la década de 1930, cuando se establecieron récords de velocidad importantes. Hoy, Rolex es un ilustre socio de los campeonatos de resistencia más exigentes, los eventos más emblemáticos y los nombres más destacados del deporte."
+                }
+            ]          
+        }
+    ]
+}
